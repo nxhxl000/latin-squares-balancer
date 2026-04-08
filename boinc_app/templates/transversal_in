@@ -1,0 +1,19 @@
+<file_info>
+    <number>0</number>
+</file_info>
+<workunit>
+    <file_ref>
+        <file_number>0</file_number>
+        <open_name>input.json</open_name>
+    </file_ref>
+<rsc_fpops_est>100000000000</rsc_fpops_est>
+    <rsc_fpops_bound>5000000000000</rsc_fpops_bound>
+    <rsc_memory_bound>67108864</rsc_memory_bound>
+    <rsc_disk_bound>1048576</rsc_disk_bound>
+    <delay_bound>86400</delay_bound>
+    <min_quorum>2</min_quorum>
+    <target_nresults>2</target_nresults>
+    <max_error_results>2</max_error_results>
+    <max_total_results>4</max_total_results>
+    <max_success_results>2</max_success_results>
+</workunit>

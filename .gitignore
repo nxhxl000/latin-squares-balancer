@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.Zone.Identifier
+boinc_app/worker/transversal_worker
+slurm_app/bin/slurm_transversal

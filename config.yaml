@@ -1,0 +1,51 @@
+ssh:
+  user: "peep"
+  key_path: "~/.ssh/peep"   # ключ по умолчанию
+  timeout: 15
+  port: 22
+
+server:
+  host: "89.169.174.89"
+  name: "boincserver"
+  key_path: "~/.ssh/peep"  
+  project_dir: "/home/boincadm/projects/test"
+  boinc_user: "boincadm"
+  rpc_password: ""
+  expected_daemons: 8
+  ready_timeout: 120
+
+clients:
+  - host: "213.165.221.54"
+    name: "boincclient3"
+    key_path: "~/.ssh/peep"
+    rpc_password: ""
+
+  - host: "89.169.170.54"
+    name: "boincclient1"
+    key_path: "~/.ssh/peep"
+    rpc_password: ""
+
+  - host: "158.160.89.42"
+    name: "boincclient2"
+    key_path: "~/.ssh/ssh-key-gleb-boinc"   
+    rpc_password: ""
+
+cluster:
+  ssh_user: "peep"
+  ssh_key: "~/.ssh/ssh-key-gleb-boinc"
+
+  head:
+    host: "213.165.218.57"         # внешний IP (SSH)
+    internal_host: "10.0.0.34"     # внутренний IP (NFS/Slurm) 
+    name: "slurm-head"
+
+  workers:
+    - host: "213.165.223.20"        # внешний IP (SSH)
+      internal_host: "10.0.0.14"   # внутренний IP 
+      name: "slurm-worker-1"
+    - host: "213.165.209.70"      # внешний IP (SSH)
+      internal_host: "10.0.0.19"   # внутренний IP 
+      name: "slurm-worker-2"
+
+  munge_key: "/etc/munge/munge.key"      # путь к munge ключу
+  slurm_conf: "/etc/slurm/slurm.conf"   # путь к конфигу slurm
